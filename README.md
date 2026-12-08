@@ -3,7 +3,7 @@
 Operator and builder. I start businesses, run them day to day, and use AI to build the tools they need.
 
 ### What I'm working on
-- **Co-founder, VVH Construction Group.** A residential general contracting company in New Jersey focused on kitchen, bath and buildouts. I handle clients, contracts, permits, compliance and collections. About $350K contracted across 5 projects in our first year.
+- **Co-founder, VVH Construction Group.** A residential general contracting company in New Jersey focused on kitchen, bath and buildouts. I handle clients, contracts, permits, compliance and collections.
 - **Co-founder, [Speakar AI](https://speakar.ai).** AI phone agents and ordering and marketing tools for local businesses.
 
 ### Things I've built
